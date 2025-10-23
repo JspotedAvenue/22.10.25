@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+
+        class Student {
+            #name = ''
+            #age = 0
+            #surname = ''
+            #email = ''
+            #phone = ''
+            constructor(name, age, surname, email, phone) {
+                this.#name = name
+                this.#age = age
+                this.#surname = surname
+                this.#email = email
+                this.#phone = phone
+            }
+            Input() {
+                this.#name = prompt("Enter Your Name: ")
+                this.#age = prompt("Enter Age: ")
+                this.#surname = prompt("Enter Surname: ")
+                this.#email = prompt("Your E-Mail: ")
+                this.#phone = prompt("Your Number: ")
+            }
+            Output()
+            {
+                console.log("Name: "+this.#name)
+                console.log("Age: "+this.#age)
+                console.log("Surname: "+this.#surname)
+                console.log("E-mail: "+this.#email)
+                console.log("Phone: "+this.#phone)
+                document.write("Имя: "+this.#name+"<br/>")// just added
+                document.write("Age: "+this.#age+"<br/>")
+                document.write("Surname: "+this.#surname+"<br/>")
+                document.write("E-mail: "+this.#email+"<br/>")
+                document.write("Phone: "+this.#phone+"<br/>")
+            }
+            get Name() {
+                return this.#name;
+            }
+            set Name(value) {
+                this.#name=value;
+
+            }
+            get Surname() {
+                return this.#surname;
+            }
+            set Surname(value) {
+                this.#surname=value;
+
+            }
+            get Email() {
+                return this.#email;
+            }
+            set Email(value) {
+                this.#email=value;
+
+            }
+            get Phone() {
+                return this.#phone;
+            }
+            set Phone(value) {
+                this.#phone=value;
+            }
+        }
+        let obj1 = new Student("Nikita B.P", 19, "Belousov", "test@gmail.com", "+380954568816");
+        console.log(obj1.Name)
+        console.log(obj1.Surname)
+        console.log(obj1.Email)
+        console.log(obj1.Phone)
+        obj1.Name = "Petrov P."
+        console.log(obj1.Name)
+        let obj2 = new Student
+        obj2.Output()
+        obj2.Input()
+
+
+    </script>
+</body>
+
+</html>
